@@ -9,3 +9,10 @@ __pycache__/
 data/
 logs/
 .backup/
+
+.env
+__pycache__/
+*.pyc
+.venv/
+logs/
+*.db
