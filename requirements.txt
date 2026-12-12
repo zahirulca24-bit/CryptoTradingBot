@@ -1,0 +1,14 @@
+ccxt==4.5.97
+python-telegram-bot==22.8
+fastapi==0.168.0
+uvicorn==0.56.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+SQLAlchemy[asyncio]==2.1.10
+aiosqlite==0.22.1
+asyncpg==0.32.0
+pandas==3.1.2
+numpy==2.5.5
+websockets==17.4
+httpx==0.28.1
+tzdata==2026.6
